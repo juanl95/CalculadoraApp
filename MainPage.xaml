@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalculadoraApp.MainPage"
+             Title="Calculadora">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+
+            <Image Source="resultado_top.png" Aspect="AspectFit" HeightRequest="150" />
+
+            <Label Text="Número 1" FontAttributes="Bold" />
+            <Entry x:Name="EntryNumero1" Placeholder="Ingrese número 1" Keyboard="Numeric" />
+
+            <Label Text="Número 2" FontAttributes="Bold" />
+            <Entry x:Name="EntryNumero2" Placeholder="Ingrese número 2" Keyboard="Numeric" />
+
+            <Button Text="Suma" BackgroundColor="#FFEB3B" Clicked="OnSumaClicked" />
+            <Button Text="Resta" BackgroundColor="#FFEB3B" Clicked="OnRestaClicked" />
+            <Button Text="Multiplicación" BackgroundColor="#FFEB3B" Clicked="OnMultiplicacionClicked" />
+            <Button Text="División" BackgroundColor="#FFEB3B" Clicked="OnDivisionClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
